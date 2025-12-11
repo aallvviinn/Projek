@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "884353619014",
+    "project_id": "fasilitaskesehatan-213eb",
+    "storage_bucket": "fasilitaskesehatan-213eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884353619014:android:2e0f30c8bbf7cdea04e647",
+        "android_client_info": {
+          "package_name": "com.alvin.projekpmobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHJk2gGZgfNnLNBxjxAvWGUmKBfef91RA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
